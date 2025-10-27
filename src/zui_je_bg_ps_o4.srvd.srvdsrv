@@ -1,0 +1,11 @@
+@EndUserText: {
+  label: 'Service Definition for ZC_TB_JE_BG_PS'
+}
+@ObjectModel: {
+  leadingEntity: {
+    name: 'ZC_TB_JE_BG_PS'
+  }
+}
+define service ZUI_JE_BG_PS_O4 provider contracts odata_v4_ui {
+  expose ZC_TB_JE_BG_PS as JournalEntryBackgroundJob;
+}

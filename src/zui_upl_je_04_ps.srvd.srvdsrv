@@ -1,0 +1,8 @@
+@EndUserText.label: 'Service Definition for PS'
+define service ZUI_UPL_JE_04_PS {
+  expose ZC_UPL_JE_PS   as JournalEntryFile;
+  expose ZC_JE_FILES_PS as JournalEntryAttachment;
+  expose ZC_JE_H_PS     as JournalEntryHeader;
+  expose ZC_JE_I_PS     as JournalEntryItem;
+  expose ZC_JE_L_PS     as JournalEntryLog;
+}

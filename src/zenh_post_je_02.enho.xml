@@ -1,0 +1,20 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<abapGit version="v1.0.0" serializer="LCL_OBJECT_ENHO" serializer_version="v1.0.0">
+ <asx:abap xmlns:asx="http://www.sap.com/abapxml" version="1.0">
+  <asx:values>
+   <TOOL>BADI_IMPL</TOOL>
+   <SHORTTEXT>Enhance post JE</SHORTTEXT>
+   <SPOT_NAME>J1IG_ENH_JV</SPOT_NAME>
+   <IMPL>
+    <ENH_BADI_IMPL_DATA>
+     <SPOT_NAME>J1IG_ENH_JV</SPOT_NAME>
+     <BADI_NAME>J1IG_BADI_JV</BADI_NAME>
+     <IMPL_NAME>ZENH_POST_JE_02</IMPL_NAME>
+     <IMPL_CLASS>ZCL_POST_JE_02</IMPL_CLASS>
+     <IMPL_SHORTTEXT>Post JE</IMPL_SHORTTEXT>
+     <LOCKED_IN_CUSTOMIZING>X</LOCKED_IN_CUSTOMIZING>
+    </ENH_BADI_IMPL_DATA>
+   </IMPL>
+  </asx:values>
+ </asx:abap>
+</abapGit>

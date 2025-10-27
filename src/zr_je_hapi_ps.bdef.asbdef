@@ -1,0 +1,90 @@
+managed implementation in class ZCL_R_JE_HAPI_PS unique;
+strict ( 2 );
+with draft;
+define behavior for ZR_JE_HAPI_PS alias PostJEAsynchronous
+persistent table ztb_je_hapi_ps
+draft table ztb_je_hapi_ps_d
+etag master LocalLastChangedAt
+lock master total etag LastChangedAt
+authorization master ( global )
+
+{
+  field ( readonly )
+  UuidH,
+  CreatedBy,
+  CreatedAt,
+  LocalLastChangedBy,
+  LocalLastChangedAt,
+  LastChangedAt;
+
+  field ( numbering : managed )
+  UuidH;
+
+  association _JournalEntryLog { create ( authorization : update ); with draft; }
+
+
+  create;
+  update;
+  delete;
+
+  draft action Activate optimized;
+  draft action Discard;
+  draft action Edit;
+  draft action Resume;
+  draft determine action Prepare;
+
+  mapping for ztb_je_hapi_ps
+    {
+      UuidH              = uuid_h;
+      Referenceid        = referenceid;
+      Referenceuuid      = referenceuuid;
+      Accountingdocument = accountingdocument;
+      Companycode        = companycode;
+      Fiscalyear         = fiscalyear;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      LocalLastChangedBy = local_last_changed_by;
+      LocalLastChangedAt = local_last_changed_at;
+      LastChangedAt      = last_changed_at;
+    }
+}
+
+define behavior for ZR_JE_IAPI_PS alias JEAsynchronousLog
+persistent table ztb_je_iapi_ps
+draft table ztb_je_iapi_ps_d
+etag master LocalLastChangedAt
+lock dependent by _PostJEAsynchronous
+authorization dependent by _PostJEAsynchronous
+
+{
+  field ( readonly )
+  UuidI,
+  UUIDH,
+  CreatedBy,
+  CreatedAt,
+  LocalLastChangedBy,
+  LocalLastChangedAt,
+  LastChangedAt;
+
+  field ( numbering : managed )
+  UuidI;
+
+  association _PostJEAsynchronous { with draft; }
+
+  update;
+  delete;
+
+  mapping for ztb_je_iapi_ps
+    {
+      UuidI              = uuid_i;
+      UuidH              = uuid_h;
+      Typeid             = typeid;
+      Severitycode       = severitycode;
+      Note               = note;
+      CreatedBy          = created_by;
+      CreatedAt          = created_at;
+      LocalLastChangedBy = local_last_changed_by;
+      LocalLastChangedAt = local_last_changed_at;
+      LastChangedAt      = last_changed_at;
+    }
+}

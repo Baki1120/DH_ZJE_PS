@@ -1,0 +1,158 @@
+@Metadata.layer: #CORE
+@UI.createHidden: true
+@UI.headerInfo: { typeName: 'Journal Entries Asynchronous',
+                  typeNamePlural: 'Journal Entries Asynchronous',
+                  typeImageUrl: 'sap-icon://excel-attachment',
+                  title: { type: #STANDARD, value: 'UuidH', label: 'Journal Entries Asynchronous' },
+                  description: { type: #STANDARD, label: 'Journal Entries Asynchronous', value: 'UuidH' } }
+annotate view ZC_JE_HAPI_PS with
+{
+  @EndUserText.label: 'UuidH'
+  @UI.facet: [ {
+    label: 'Journal Entries Asynchronous',
+    id: 'JournalEntriesAsynchronous',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  },
+    { id: 'JournalEntriesLog',
+      purpose: #STANDARD,
+      type: #LINEITEM_REFERENCE,
+      label: 'Journal Entry Log',
+      position: 20,
+      targetElement: '_JournalEntryLog' } ]
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'UuidH'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'UuidH'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  UuidH;
+
+  @EndUserText.label: 'Referenceid'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'Referenceid'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'Referenceid'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  Referenceid;
+
+  @EndUserText.label: 'Referenceuuid'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'Referenceuuid'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'Referenceuuid'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  Referenceuuid;
+
+  @EndUserText.label: 'Accountingdocument'
+  @UI.identification: [ {
+    position: 40 ,
+    label: 'Accountingdocument'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'Accountingdocument'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  Accountingdocument;
+
+  @EndUserText.label: 'Companycode'
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'Companycode'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'Companycode'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  Companycode;
+
+  @UI.identification: [ {
+    position: 60
+  } ]
+  @UI.lineItem: [ {
+    position: 60
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  Fiscalyear;
+
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  CreatedBy;
+
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  CreatedAt;
+
+  @UI.identification: [ {
+    position: 90
+  } ]
+  @UI.lineItem: [ {
+    position: 90
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  LocalLastChangedBy;
+
+  @UI.identification: [ {
+    position: 100, label: 'Change On'
+  } ]
+  @UI.lineItem: [ {
+    position: 100, label: 'Change On'
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  LocalLastChangedAt;
+
+  @UI.identification: [ {
+    position: 110, label: 'Last Change At'
+  } ]
+  @UI.lineItem: [ {
+    position: 110, label: 'Last Change At'
+  } ]
+  @UI.selectionField: [ {
+    position: 110
+  } ]
+  LastChangedAt;
+}

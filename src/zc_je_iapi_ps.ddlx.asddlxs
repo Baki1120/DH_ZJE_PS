@@ -1,0 +1,143 @@
+@Metadata.layer: #CORE
+@UI.createHidden: true
+@UI.headerInfo: { typeName: 'Journal Entries Log',
+                  typeNamePlural: 'Journal Entries Log',
+                  typeImageUrl: 'sap-icon://add-document',
+                  title: { type: #STANDARD, value: 'UuidI', label: 'Journal Entry Log', iconUrl: 'sap-icon://upload' },
+                  description: { type: #STANDARD, label: 'Journal Entry Log', value: 'UuidI' } }
+
+annotate view ZC_JE_IAPI_PS with
+{
+  @EndUserText.label: 'UuidI'
+  @UI.facet: [ {
+    label: 'Journal Entries Log',
+    id: 'JournalEntriesLog',
+    purpose: #STANDARD,
+    position: 10 ,
+    type: #IDENTIFICATION_REFERENCE
+  } ]
+  @UI.identification: [ {
+    position: 10 ,
+    label: 'UuidI'
+  } ]
+  @UI.lineItem: [ {
+    position: 10 ,
+    label: 'UuidI'
+  } ]
+  @UI.selectionField: [ {
+    position: 10
+  } ]
+  UuidI;
+
+  @EndUserText.label: 'UuidH'
+  @UI.identification: [ {
+    position: 20 ,
+    label: 'UuidH'
+  } ]
+  @UI.lineItem: [ {
+    position: 20 ,
+    label: 'UuidH'
+  } ]
+  @UI.selectionField: [ {
+    position: 20
+  } ]
+  UuidH;
+
+  @EndUserText.label: 'Typeid'
+  @UI.identification: [ {
+    position: 30 ,
+    label: 'Typeid'
+  } ]
+  @UI.lineItem: [ {
+    position: 30 ,
+    label: 'Typeid'
+  } ]
+  @UI.selectionField: [ {
+    position: 30
+  } ]
+  Typeid;
+
+  @EndUserText.label: 'Severitycode'
+  @UI.identification: [ {
+    position: 40 ,
+    label: 'Severitycode'
+  } ]
+  @UI.lineItem: [ {
+    position: 40 ,
+    label: 'Severitycode'
+  } ]
+  @UI.selectionField: [ {
+    position: 40
+  } ]
+  Severitycode;
+
+  @EndUserText.label: 'Note'
+  @UI.identification: [ {
+    position: 50 ,
+    label: 'Note'
+  } ]
+  @UI.lineItem: [ {
+    position: 50 ,
+    label: 'Note'
+  } ]
+  @UI.selectionField: [ {
+    position: 50
+  } ]
+  @UI.multiLineText: true
+  Note;
+
+  @UI.identification: [ {
+    position: 60
+  } ]
+  @UI.lineItem: [ {
+    position: 60
+  } ]
+  @UI.selectionField: [ {
+    position: 60
+  } ]
+  CreatedBy;
+
+  @UI.identification: [ {
+    position: 70
+  } ]
+  @UI.lineItem: [ {
+    position: 70
+  } ]
+  @UI.selectionField: [ {
+    position: 70
+  } ]
+  CreatedAt;
+
+  @UI.identification: [ {
+    position: 80
+  } ]
+  @UI.lineItem: [ {
+    position: 80
+  } ]
+  @UI.selectionField: [ {
+    position: 80
+  } ]
+  LocalLastChangedBy;
+
+  @UI.identification: [ {
+    position: 90, label: 'Change On'
+  } ]
+  @UI.lineItem: [ {
+    position: 90, label: 'Change On'
+  } ]
+  @UI.selectionField: [ {
+    position: 90
+  } ]
+  LocalLastChangedAt;
+
+  @UI.identification: [ {
+    position: 100, label: 'Last Change At'
+  } ]
+  @UI.lineItem: [ {
+    position: 100, label: 'Last Change At'
+  } ]
+  @UI.selectionField: [ {
+    position: 100
+  } ]
+  LastChangedAt;
+}

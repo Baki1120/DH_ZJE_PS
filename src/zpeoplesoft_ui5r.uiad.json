@@ -1,0 +1,35 @@
+{
+  "formatVersion": "2",
+  "header": {
+    "description": "Peoplesoft JE Application",
+    "originalLanguage": "en",
+    "abapLanguageVersion": "cloudDevelopment"
+  },
+  "generalInformation": {
+    "appType": "ui5",
+    "catalogId": "SAP_TC_UI5_REPO_UIAD",
+    "targetMappingTitle": "Peoplesoft JE Application"
+  },
+  "ui5AppDetails": {
+    "appId": "peoplesoft"
+  },
+  "navigation": {
+    "targetMappingId": "UI5R_90AE8E067FCF49EDA34BC5DFD53E3E38587D6B8F_TM",
+    "semanticObject": "ZPEOPLESOFT",
+    "action": "display",
+    "desktop": true,
+    "tablet": true,
+    "phone": true
+  },
+  "tiles": [
+    {
+      "id": "UI5R_90AE8E067FCF49EDA34BC5DFD53E3E38587D6B8F_AL",
+      "tileType": "static",
+      "isDefault": true,
+      "standard": {
+        "title": "Peoplesoft JE Application",
+        "subtitle": "Peoplesoft JE Application"
+      }
+    }
+  ]
+}

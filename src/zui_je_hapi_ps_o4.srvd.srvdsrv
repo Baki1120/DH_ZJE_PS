@@ -1,0 +1,6 @@
+@EndUserText.label: 'Journal Entry - Post (Asynchronous)'
+@ObjectModel: {leadingEntity: {name: 'ZC_JE_HAPI_PS'}}
+define service ZUI_JE_HAPI_PS_O4 {
+  expose ZC_JE_HAPI_PS as PostJEAsynchronous;
+  expose ZC_JE_IAPI_PS as JEAsynchronousLog;
+}
